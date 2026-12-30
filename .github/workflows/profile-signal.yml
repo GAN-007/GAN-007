@@ -1,0 +1,33 @@
+name: Refresh public profile signal
+on:
+  schedule:
+    - cron: '20 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-signal
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Refresh verified public metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update-profile-signal.py
+      - name: Verify and commit changed metrics
+        run: |
+          python3 -c "import json,xml.etree.ElementTree as ET; d=json.load(open('assets/profile-signal.json')); assert d['public_repositories']==d['non_fork_public_repositories']+d['forked_public_repositories']; assert d['non_fork_public_repositories']==sum(d['primary_language_counts'].values())+d['repositories_without_primary_language']; ET.parse('assets/github-activity-green.svg'); ET.parse('assets/github-languages-green.svg')"
+          git diff --check
+          git add -- assets/profile-signal.json assets/github-activity-green.svg assets/github-languages-green.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(profile): refresh public repository signal"
+            git push
+          fi

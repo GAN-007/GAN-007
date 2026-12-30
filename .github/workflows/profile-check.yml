@@ -1,0 +1,20 @@
+name: Validate GitHub profile
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image decoder
+        run: python3 -m pip install --disable-pip-version-check 'Pillow>=10,<15'
+      - name: Verify animation, cards and profile references
+        run: |
+          python3 scripts/check-profile.py
+          python3 -m py_compile scripts/enhance-source-banner.py scripts/update-profile-signal.py
+          git diff --check

@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./assets/gan-cyber-banner.gif" width="100%" alt="George Alfred Nyamema | GAN-007 — Software Engineering, Data &amp; AI, Cybersecurity; animated green terminal and data-system interface" />
+<img src="./assets/gan-cyber-banner.gif" width="100%" alt="George Alfred Nyamema | GAN-007 — Software Engineering, Data &amp; AI, Cybersecurity; enhanced original green terminal animation with layered engineering, data-system and defensive-security overlays" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-gan--007.github.io-176B45?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gan-007.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-George%20Nyamema-176B45?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-nyamema-568418186)
-[![Email](https://img.shields.io/badge/EMAIL-georgenyamema%40gmail.com-176B45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:georgenyamema@gmail.com)
-[![CV](https://img.shields.io/badge/CV-View%20%2F%20Download-176B45?style=for-the-badge&logo=readthedocs&logoColor=white)](https://gan-007.github.io/cv.html)
+<a href="https://gan-007.github.io/"><img src="./assets/badges/portfolio.svg" alt="Portfolio: gan-007.github.io" /></a>
+<a href="https://www.linkedin.com/in/george-nyamema-568418186"><img src="./assets/badges/linkedin.svg" alt="LinkedIn: George Nyamema" /></a>
+<a href="mailto:georgenyamema@gmail.com"><img src="./assets/badges/email.svg" alt="Email George Nyamema" /></a>
+<a href="https://gan-007.github.io/cv.html"><img src="./assets/badges/cv.svg" alt="View or download CV" /></a>
 
 </div>
 
@@ -114,60 +114,67 @@ Full-stack AI document processing with a FastAPI backend, React interface, side-
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-Expert-246B47?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-Production-236344?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-APIs-24774C?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-Frontend-216B48?style=flat-square&logo=react&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ESNext-25764D?style=flat-square&logo=javascript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Advanced%20SQL-1D6846?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-236E47?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-2C7651?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Cloud-195B3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-Cloud-1F6546?style=flat-square&logo=googlecloud&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-ML-256E48?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-ML-236B44?style=flat-square&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-LLMs-286E47?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-Systems-29664A?style=flat-square&logo=linux&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-286B4B?style=flat-square&logo=githubactions&logoColor=white)
+<img src="./assets/badges/python.svg" alt="Python (Expert)" />
+<img src="./assets/badges/django.svg" alt="Django (Production)" />
+<img src="./assets/badges/fastapi.svg" alt="FastAPI (APIs)" />
+<img src="./assets/badges/react.svg" alt="React (Frontend)" />
+<img src="./assets/badges/javascript.svg" alt="JavaScript (ESNext)" />
+<img src="./assets/badges/postgresql.svg" alt="PostgreSQL (Advanced SQL)" />
+<img src="./assets/badges/docker.svg" alt="Docker (Containers)" />
+<img src="./assets/badges/kubernetes.svg" alt="Kubernetes (Orchestration)" />
+<img src="./assets/badges/aws.svg" alt="AWS (Cloud)" />
+<img src="./assets/badges/gcp.svg" alt="GCP (Cloud)" />
+<img src="./assets/badges/pytorch.svg" alt="PyTorch (ML)" />
+<img src="./assets/badges/tensorflow.svg" alt="TensorFlow (ML)" />
+<img src="./assets/badges/hugging-face.svg" alt="Hugging Face (LLMs)" />
+<img src="./assets/badges/linux.svg" alt="Linux (Systems)" />
+<img src="./assets/badges/github-actions.svg" alt="GitHub Actions (CI/CD)" />
 
 </div>
 
 ## Engineering profile
 
-```text
-GAN-007
-├── Software Engineering
-│   ├── Python · Django · DRF · FastAPI · Flask
-│   ├── React · JavaScript · HTML5 · CSS3
-│   ├── REST · GraphQL · Integrations · Auth/RBAC
-│   └── Testing · Security · Performance · Architecture
-├── Data & Intelligence
-│   ├── PostgreSQL · MySQL · Advanced SQL
-│   ├── Data Science · Analytics · BI · KPI Governance
-│   ├── ML · NLP · LLMs · Multi-Agent Systems
-│   └── Risk · Finance · Credit · Lifecycle Analytics
-├── Platform Engineering
-│   ├── Docker · Kubernetes · Linux
-│   ├── AWS · GCP · Azure
-│   └── CI/CD · Automation · Monitoring
-└── Delivery
-    ├── Technical Leadership
-    ├── Product & Business Translation
-    └── Production Ownership
-```
+**Software engineering**
+- Python, Django, DRF, FastAPI and Flask
+- React, JavaScript, HTML5 and CSS3
+- REST, GraphQL, integrations and authentication/RBAC
+- Testing, security, performance and architecture
+
+**Data & intelligence**
+- PostgreSQL, MySQL and advanced SQL
+- Data science, analytics, business intelligence and KPI governance
+- ML, NLP, LLMs and multi-agent systems
+- Risk, finance, credit and lifecycle analytics
+
+**Platform engineering**
+- Docker, Kubernetes and Linux
+- AWS, GCP and Azure
+- CI/CD, automation and monitoring
+
+**Delivery**
+- Technical leadership
+- Product & business translation
+- Production ownership
 
 ## Live GitHub signal
 
+Public GitHub data, refreshed weekly from the [GitHub REST API](https://api.github.com/users/GAN-007). These locally hosted cards retain the last verified snapshot if a refresh fails.
+
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GAN-007&show_icons=true&hide_border=true&theme=transparent&title_color=21884E&icon_color=239D59&text_color=32955C&rank_icon=github" alt="GAN-007 GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GAN-007&layout=compact&hide_border=true&theme=transparent&title_color=21884E&text_color=32955C&langs_count=8" alt="GAN-007 top languages" />
+<a href="https://github.com/GAN-007?tab=repositories"><img width="100%" src="./assets/github-activity-green.svg" alt="GAN-007 public GitHub repository, non-fork, fork, follower and star counts; dated snapshot" /></a>
+
+<br/>
+
+<a href="https://github.com/GAN-007?tab=repositories"><img width="100%" src="./assets/github-languages-green.svg" alt="Primary language distribution by count of non-fork public repositories; dated snapshot, not lines of code" /></a>
 
 <br/>
 
 <img src="./assets/engineering-signal-green.svg" width="100%" alt="GAN-007 engineering achievement matrix" />
 
 </div>
+
+[Explore all public repositories](https://github.com/GAN-007?tab=repositories) · [View source data](./assets/profile-signal.json)
 
 ## How I turn complex work into dependable systems
 
@@ -192,6 +199,6 @@ I’m interested in technically demanding work where I can combine **software en
 
 ### Build systems. Understand the data. Automate the friction. Ship measurable outcomes.
 
-[![Explore Portfolio](https://img.shields.io/badge/EXPLORE%20THE%20FULL%20PORTFOLIO-176B45?style=for-the-badge)](https://gan-007.github.io/)
+<a href="https://gan-007.github.io/"><img src="./assets/badges/portfolio.svg" alt="Explore the full portfolio" /></a>
 
 </div>
