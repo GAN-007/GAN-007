@@ -1,16 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/gan-terminal-cinematic-v3.png" />
-  <img src="./assets/gan-terminal-cinematic-v3.gif" width="100%" alt="George Alfred Nyamema | GAN-007, integrated into the original warm CRT terminal footage with subtle phosphor typography" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/gan-terminal-cinematic-v4.png" />
+  <img src="./assets/gan-terminal-cinematic-v4.gif" width="100%" alt="G.A.N/007 integrated into the original warm CRT terminal footage with subtle phosphor typography" />
 </picture>
 
 <br/>
 
 <a href="https://gan-007.github.io/"><img src="./assets/badges/portfolio.svg" alt="Portfolio: gan-007.github.io" /></a>
 <a href="https://www.linkedin.com/in/george-nyamema-568418186"><img src="./assets/badges/linkedin.svg" alt="LinkedIn: George Nyamema" /></a>
-<a href="mailto:georgenyamema@gmail.com"><img src="./assets/badges/email.svg" alt="Email George Nyamema" /></a>
-<a href="https://gan-007.github.io/cv.html"><img src="./assets/badges/cv.svg" alt="View or download CV" /></a>
 
 </div>
 
