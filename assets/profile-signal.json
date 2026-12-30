@@ -1,0 +1,25 @@
+{
+  "source": "https://api.github.com/users/GAN-007",
+  "snapshot_utc": "2026-12-30",
+  "public_repositories": 87,
+  "non_fork_public_repositories": 49,
+  "forked_public_repositories": 38,
+  "followers": 11,
+  "stars_non_fork_public_repositories": 3,
+  "primary_language_counts": {
+    "Python": 15,
+    "C": 6,
+    "HTML": 5,
+    "JavaScript": 4,
+    "CSS": 2,
+    "R": 2,
+    "Shell": 2,
+    "Blade": 1,
+    "Go": 1,
+    "PHP": 1,
+    "Rust": 1,
+    "TypeScript": 1
+  },
+  "repositories_without_primary_language": 8,
+  "language_scope": "Primary language per non-fork public repository; not lines of code."
+}
