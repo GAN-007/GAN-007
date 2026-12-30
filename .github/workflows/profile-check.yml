@@ -16,5 +16,5 @@ jobs:
       - name: Verify animation, cards and profile references
         run: |
           python3 scripts/check-profile.py
-          python3 -m py_compile scripts/enhance-source-banner.py scripts/update-profile-signal.py
+          python3 -m py_compile scripts/render-terminal-cinematic-v3.py scripts/enhance-source-banner.py scripts/update-profile-signal.py
           git diff --check

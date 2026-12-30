@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./assets/gan-cyber-banner.gif" width="100%" alt="George Alfred Nyamema | GAN-007 — Software Engineering, Data &amp; AI, Cybersecurity; enhanced original green terminal animation with layered engineering, data-system and defensive-security overlays" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/gan-terminal-cinematic-v3.png" />
+  <img src="./assets/gan-terminal-cinematic-v3.gif" width="100%" alt="George Alfred Nyamema | GAN-007, integrated into the original warm CRT terminal footage with subtle phosphor typography" />
+</picture>
 
 <br/>
 

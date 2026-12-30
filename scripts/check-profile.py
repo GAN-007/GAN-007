@@ -8,26 +8,37 @@ readme=(ROOT/'README.md').read_text()
 assets=re.findall(r'src="(\./assets/[^"]+)"',readme)
 assert len(assets)==25,assets
 for a in assets:assert (ROOT/a).is_file(),a
-assert 'gan-orbit-alien.svg' not in readme
+assert 'gan-orbit-alien.svg' not in readme and 'gan-cyber-banner.gif' not in readme
+assert './assets/gan-terminal-cinematic-v3.gif' in readme and './assets/gan-terminal-cinematic-v3.png' in readme
 assert 'github-readme-stats.vercel.app' not in readme and 'img.shields.io' not in readme
 assert 'george-nyamema-568418186' in readme
 assert not re.search(r'7C3AED|8b5cf6|a78bfa|purple',readme,re.I)
 section=readme.split('## Engineering profile',1)[1].split('## Live GitHub signal',1)[0]
 assert '```' not in section and '├' not in section and '└' not in section
 assert all(v in section for v in ('Software engineering','Data & intelligence','Platform engineering','Delivery','Production ownership'))
-gif=ROOT/'assets/gan-cyber-banner.gif'
+gif=ROOT/'assets/gan-terminal-cinematic-v3.gif'
 assert gif.stat().st_size<5_500_000
 with Image.open(gif) as im:
-    assert im.size==(780,359)
-    assert im.n_frames==40
+    assert im.size==(540,309)
+    assert im.n_frames==27
     assert im.info['loop']==0
     frames=[];duration=0
     for n in range(im.n_frames):
         im.seek(n);im.load();duration+=im.info['duration']
-        if n in [0,13,26,39]:frames.append(im.convert('RGB'))
-    assert duration==5190
+        if n in [0,9,18,26]:frames.append(im.convert('RGB'))
+    assert duration==1620
     assert all(ImageChops.difference(frames[0],f).getbbox() is not None for f in frames[1:])
-with Image.open(ROOT/'assets/gan-cyber-banner.png') as im:assert im.size==(900,414)
+with Image.open(ROOT/'assets/gan-terminal-cinematic-v3.png') as poster:
+    assert poster.size==(540,309)
+    with Image.open(gif) as im:assert ImageChops.difference(poster.convert('RGB'),im.convert('RGB')).getbbox() is None
+proof=json.loads((ROOT/'assets/gan-terminal-cinematic-v3-provenance.json').read_text())
+assert proof['source_sha256']=='7e584297807785a6f59dcd73c545548e0e2dcbb844e521d0fb90d7a901eb4b66'
+assert proof['output_sha256']==hashlib.sha256(gif.read_bytes()).hexdigest()
+assert proof['source_size']==proof['output_size']==[540,309]
+assert proof['source_frames']==proof['output_frames']==27
+assert proof['source_duration_ms']==proof['output_duration_ms']==1620
+assert len(proof['source_preservation_mean_rgb_error_outside_identity_per_frame'])==27
+assert proof['source_preservation_max_mean_rgb_error_outside_identity']==max(proof['source_preservation_mean_rgb_error_outside_identity_per_frame'])<1
 for p in (ROOT/'assets/stack-cloud-green.svg',ROOT/'assets/engineering-signal-green.svg',ROOT/'assets/github-activity-green.svg',ROOT/'assets/github-languages-green.svg'):
     ET.parse(p)
     assert not re.search(r'7c3aed|8b5cf6|a78bfa|4c1d95|120b2c|818cf8',p.read_text(),re.I)
@@ -40,4 +51,4 @@ assert d['snapshot_utc'] in (ROOT/'assets/github-activity-green.svg').read_text(
 assert d['snapshot_utc'] in (ROOT/'assets/github-languages-green.svg').read_text()
 assert len(re.findall(r'<td width="50%"',readme))==8
 assert 'Explore more:' in readme
-print('PASS: 25 local image references (24 unique assets); 40 frames, 5.19 seconds, loop; source-based enhanced banner; 8 projects retained; wrapped engineering stack; dated and reconciled public GitHub cards.')
+print('PASS: 25 local image references (24 unique assets); 27 exact source frames, 1.62 seconds, loop; native cinematic banner with validated provenance and static first-frame fallback; 8 projects retained; wrapped engineering stack; dated and reconciled public GitHub cards.')
