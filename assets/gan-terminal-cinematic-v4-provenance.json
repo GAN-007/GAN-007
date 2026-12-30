@@ -1,0 +1,53 @@
+{
+  "source_sha256": "7e584297807785a6f59dcd73c545548e0e2dcbb844e521d0fb90d7a901eb4b66",
+  "source_size": [
+    540,
+    309
+  ],
+  "source_frames": 27,
+  "source_duration_ms": 1620,
+  "output_size": [
+    540,
+    309
+  ],
+  "output_frames": 27,
+  "output_duration_ms": 1620,
+  "identity_text": "G.A.N/007",
+  "identity_region": [
+    175,
+    130,
+    365,
+    181
+  ],
+  "source_preservation_mean_rgb_error_outside_identity_per_frame": [
+    0.2467,
+    0.2808,
+    0.3149,
+    0.3209,
+    0.2887,
+    0.2899,
+    0.2634,
+    0.2531,
+    0.2856,
+    0.2977,
+    0.2848,
+    0.3295,
+    0.3201,
+    0.282,
+    0.3418,
+    0.3201,
+    0.2701,
+    0.262,
+    0.272,
+    0.2568,
+    0.2738,
+    0.2501,
+    0.2921,
+    0.198,
+    0.1597,
+    0.244,
+    0.1282
+  ],
+  "source_preservation_max_mean_rgb_error_outside_identity": 0.3418,
+  "output_sha256": "f8afb6ce4ddc3087b6e861e248a6813e98bdbc950df6a852bcf96ab13290baf9"
+}

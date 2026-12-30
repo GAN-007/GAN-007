@@ -7,8 +7,6 @@ OUT=ROOT/'assets/badges'
 CONTACT={
  'portfolio':('PORTFOLIO','gan-007.github.io'),
  'linkedin':('LINKEDIN','George Nyamema'),
- 'email':('EMAIL','georgenyamema@gmail.com'),
- 'cv':('CV','View / Download'),
 }
 SKILLS={
  'python':('Python','Expert'),'django':('Django','Production'),
