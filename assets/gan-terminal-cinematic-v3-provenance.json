@@ -1,0 +1,52 @@
+{
+  "source_sha256": "7e584297807785a6f59dcd73c545548e0e2dcbb844e521d0fb90d7a901eb4b66",
+  "source_size": [
+    540,
+    309
+  ],
+  "source_frames": 27,
+  "source_duration_ms": 1620,
+  "output_size": [
+    540,
+    309
+  ],
+  "output_frames": 27,
+  "output_duration_ms": 1620,
+  "identity_region": [
+    128,
+    119,
+    412,
+    181
+  ],
+  "source_preservation_mean_rgb_error_outside_identity_per_frame": [
+    0.2427,
+    0.2788,
+    0.3101,
+    0.3207,
+    0.285,
+    0.2879,
+    0.2567,
+    0.2522,
+    0.2881,
+    0.2994,
+    0.2826,
+    0.3308,
+    0.3205,
+    0.2822,
+    0.347,
+    0.3225,
+    0.2718,
+    0.2687,
+    0.2796,
+    0.2644,
+    0.2823,
+    0.2522,
+    0.2838,
+    0.2048,
+    0.1658,
+    0.2508,
+    0.1343
+  ],
+  "source_preservation_max_mean_rgb_error_outside_identity": 0.347,
+  "output_sha256": "62b3fdd895ba70be13ae62bb5a4e80a58750b2082a73b7dca8da0601c0d7e2ea"
+}
