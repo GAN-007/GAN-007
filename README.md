@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/GAN-007/GAN-007/main/assets/gan-orbit-alien.svg" width="100%" alt="George Alfred Nyamema — Engineering, Data and AI; purple solar system with friendly green aliens and hovering spaceship" />
+<img src="./assets/gan-cyber-banner.gif" width="100%" alt="George Alfred Nyamema | GAN-007 — Software Engineering, Data &amp; AI, Cybersecurity; animated green terminal and data-system interface" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-gan--007.github.io-0B63E6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gan-007.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-George%20Nyamema-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/george-nyamema-5684181)
-[![Email](https://img.shields.io/badge/EMAIL-georgenyamema%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:georgenyamema@gmail.com)
-[![CV](https://img.shields.io/badge/CV-View%20%2F%20Download-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white)](https://gan-007.github.io/cv.html)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-gan--007.github.io-176B45?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gan-007.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-George%20Nyamema-176B45?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/george-nyamema-568418186)
+[![Email](https://img.shields.io/badge/EMAIL-georgenyamema%40gmail.com-176B45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:georgenyamema@gmail.com)
+[![CV](https://img.shields.io/badge/CV-View%20%2F%20Download-176B45?style=for-the-badge&logo=readthedocs&logoColor=white)](https://gan-007.github.io/cv.html)
 
 </div>
 
@@ -25,7 +25,7 @@ I design and build systems across **data platforms, fintech analytics, full-stac
 - 💼 **Business context:** accounting, CPA training, financial modelling, fintech operations, controls and risk
 - 🌍 **Open to:** senior engineering, data/AI and hands-on technical leadership opportunities
 
-<img src="https://raw.githubusercontent.com/GAN-007/GAN-007.github.io/main/assets/profile/stack-cloud.svg" width="100%" alt="GAN technology stack" />
+<img src="./assets/stack-cloud-green.svg" width="100%" alt="GAN technology stack" />
 
 ## Featured public engineering projects
 
@@ -114,21 +114,21 @@ Full-stack AI document processing with a FastAPI backend, React interface, side-
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-Production-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-APIs-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=111)
-![JavaScript](https://img.shields.io/badge/JavaScript-ESNext-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Advanced%20SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-ML-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-ML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-LLMs-FFD21E?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-Systems-FCC624?style=flat-square&logo=linux&logoColor=111)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Expert-246B47?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-Production-236344?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-APIs-24774C?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-Frontend-216B48?style=flat-square&logo=react&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ESNext-25764D?style=flat-square&logo=javascript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Advanced%20SQL-1D6846?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-236E47?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-2C7651?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Cloud-195B3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-Cloud-1F6546?style=flat-square&logo=googlecloud&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-ML-256E48?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ML-236B44?style=flat-square&logo=tensorflow&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/Hugging%20Face-LLMs-286E47?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Systems-29664A?style=flat-square&logo=linux&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-286B4B?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -160,12 +160,12 @@ GAN-007
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GAN-007&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GAN-007 GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GAN-007&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="GAN-007 top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=GAN-007&show_icons=true&hide_border=true&theme=transparent&title_color=21884E&icon_color=239D59&text_color=32955C&rank_icon=github" alt="GAN-007 GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GAN-007&layout=compact&hide_border=true&theme=transparent&title_color=21884E&text_color=32955C&langs_count=8" alt="GAN-007 top languages" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/GAN-007/GAN-007/main/assets/engineering-signal-v2.svg" width="100%" alt="GAN-007 engineering achievement matrix" />
+<img src="./assets/engineering-signal-green.svg" width="100%" alt="GAN-007 engineering achievement matrix" />
 
 </div>
 
@@ -192,6 +192,6 @@ I’m interested in technically demanding work where I can combine **software en
 
 ### Build systems. Understand the data. Automate the friction. Ship measurable outcomes.
 
-[![Explore Portfolio](https://img.shields.io/badge/EXPLORE%20THE%20FULL%20PORTFOLIO-0B63E6?style=for-the-badge)](https://gan-007.github.io/)
+[![Explore Portfolio](https://img.shields.io/badge/EXPLORE%20THE%20FULL%20PORTFOLIO-176B45?style=for-the-badge)](https://gan-007.github.io/)
 
 </div>
