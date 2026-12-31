@@ -28,6 +28,17 @@ I design and build systems across **data platforms, fintech analytics, full-stac
 
 <img src="./assets/stack-cloud-green.svg" width="100%" alt="GAN technology stack" />
 
+## Flagship engineering evidence
+
+Four complementary systems, with architecture, reproducible evaluation artifacts and explicit verification boundaries. Inspect the recorded results and limitations rather than treating synthetic benchmarks as production performance.
+
+- **[OpenForge · agent reliability lab](https://gan-007.github.io/#flagship-openforge)** — local-model execution, policy simulation and auditable per-case traces; framework merged with hosted CI/security verification, full model benchmark incomplete. [Implementation evidence](https://github.com/GAN-007/OpenForge/pull/56).
+- **[AI Document Assistant · retrieval copilot](https://gan-007.github.io/#flagship-ai-document-assistant)** — source-grounded retrieval and tenant isolation; implementation merged with hosted verification. [200-query evaluation explorer](https://gan-007.github.io/flagships/document-intelligence/evaluation/).
+- **[BANK NOW · synthetic risk laboratory](https://gan-007.github.io/#flagship-bank-now)** — calibrated credit and fraud modelling, chronological holdout and drift evidence. [Read-only benchmark snapshot](https://gan-007.github.io/flagships/fintech-risk/evaluation/); implementation remains draft pending dependency-security remediation.
+- **[TokenForge Lab · training and compression](https://gan-007.github.io/#flagship-tokenforge-lab)** — tiny synthetic causal Transformer, LoRA adaptation, weight quantization and explicit negative-transfer evidence. [Read-only benchmark and original reproducibility source package](https://gan-007.github.io/flagships/tokenforge/evaluation/).
+
+[Research reports and reproducibility resources](https://gan-007.github.io/research/)
+
 ## Featured public engineering projects
 
 A selected, cross-disciplinary view of my work in **AI, software engineering, enterprise systems, fintech and automation**. Each project below links to a public repository, with more available in my [full repository catalogue](https://github.com/GAN-007?tab=repositories).
