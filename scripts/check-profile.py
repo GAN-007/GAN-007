@@ -62,4 +62,10 @@ assert d['snapshot_utc'] in (ROOT/'assets/github-activity-green.svg').read_text(
 assert d['snapshot_utc'] in (ROOT/'assets/github-languages-green.svg').read_text()
 assert len(re.findall(r'<td width="50%"',readme))==8
 assert 'Explore more:' in readme
+for slug in ('openforge','ai-document-assistant','bank-now','tokenforge-lab'):
+    assert f'https://gan-007.github.io/#flagship-{slug}' in readme
+assert 'https://gan-007.github.io/research/' in readme
+assert 'https://gan-007.github.io/flagships/document-intelligence/evaluation/' in readme
+assert 'https://gan-007.github.io/flagships/fintech-risk/evaluation/' in readme
+assert 'https://gan-007.github.io/flagships/tokenforge/evaluation/' in readme
 print('PASS: 23 local image references (22 unique assets); 27 exact source frames, 1.62 seconds, loop; native cinematic banner with validated provenance and static first-frame fallback; 8 projects retained; wrapped engineering stack; dated and reconciled public GitHub cards.')
